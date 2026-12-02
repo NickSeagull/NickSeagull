@@ -1,33 +1,17 @@
-# yo! I'm Nick and I'm making [NeoHaskell](https://neohaskell.org)
+![nick seagull: yes, i know wheels exist. i wanted to make one.](stickers/wheel.jpg)
 
-[![pondering](https://github.com/user-attachments/assets/ce28c27c-7177-4674-a629-46b3b42f0c53)](https://neohaskell.org)
+# i’m nick. i’m building neohaskell.
 
+it’s a programming language with an application framework built in. the framework takes care of things like storage and http endpoints. you get to spend your time on the interesting bit: the rules that make your app yours.
 
-# Nerd-stats
+write the rule yourself or let an agent take a first swing. either way, leave the next person an example they can run. “the bot said so” is a terrible onboarding document.
 
-<!--START_SECTION:waka-->
-
-```txt
-From: 03 January 2025 - To: 09 January 2025
-
-Total Time: 0 secs
-
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
-# Latest Writings
-<!-- BLOG-POST-LIST:START -->
-- [NeoHaskell v0.5.0 - HTTP, TOML, Nested Actions Now Executed and Major Refactoring](https://dev.to/neohaskell/neohaskell-v050-http-toml-nested-actions-now-executed-and-major-refactoring-4cb6)
-- [NeoHaskell v0.4.0: Update with Concurrency Fixes and Architectural Improvements](https://dev.to/neohaskell/neohaskell-v040-update-with-concurrency-fixes-and-architectural-improvements-267b)
-- [Understanding Triggers in NeoHaskell: A Gateway to Event-Driven Programming](https://dev.to/neohaskell/understanding-triggers-in-neohaskell-a-gateway-to-event-driven-programming-49nb)
-- [Introducing NeoHaskell v0.3.0: Triggers, Actions, and Services](https://dev.to/neohaskell/introducing-neohaskell-v030-triggers-actions-and-services-2ae)
-- [Announcing NeoHaskell v0.2.0: Bringing Elm-Inspired Architecture to CLI Apps](https://dev.to/neohaskell/announcing-neohaskell-v020-bringing-elm-inspired-architecture-to-cli-apps-54db)
-<!-- BLOG-POST-LIST:END -->
+<a href="https://neohaskell.org/"><img src="stickers/web.jpg" width="254" alt="visit neohaskell"></a> <a href="https://discord.com/invite/wDj3UYzec8"><img src="stickers/discord.jpg" width="254" alt="join the discord"></a> <a href="https://neohaskell.org/getting-started/create-project/"><img src="stickers/guide.jpg" width="254" alt="build your first app"></a>
 
 ---
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=nickseagull&color=blueviolet&style=for-the-badge"/>
-</div>
+## i also do consulting
+
+got ai problems? no? would you like some?
+
+[lets talk](https://x.com/NickSeagull)
