@@ -8,12 +8,6 @@ i build this stuff live. [here’s me figuring out how to add a product to a sho
 
 write the rule yourself or let an agent take a first swing. either way, leave the next person an example they can run. “the bot said so” is a terrible onboarding document.
 
-<a href="https://neohaskell.org/getting-started/create-project/"><img src="stickers/guide.jpg" width="254" alt="build your first app"></a> <a href="https://neohaskell.org/"><img src="stickers/web.jpg" width="254" alt="visit neohaskell"></a> <a href="https://discord.com/invite/wDj3UYzec8"><img src="stickers/discord.jpg" width="254" alt="join the discord"></a>
-
----
-
-## i also do consulting
-
-got ai problems? no? would you like some?
-
-if checking an agent’s work takes longer than doing the job yourself, [tell me what you tried](https://x.com/NickSeagull). we can start there.
+- [build your first app](https://neohaskell.org/getting-started/create-project/)
+- [visit neohaskell](https://neohaskell.org/)
+- [join the discord](https://discord.com/invite/wDj3UYzec8)
