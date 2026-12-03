@@ -1,5 +1,3 @@
-![nick seagull: yes, i know wheels exist. i wanted to make one.](stickers/wheel.jpg)
-
 # i’m nick. i’m building neohaskell.
 
 it’s a programming language with an application framework built in. the framework handles storage and http endpoints. whether your shop should let you create a product without a price is still your call.
