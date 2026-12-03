@@ -6,7 +6,7 @@ it’s a programming language with an application framework built in. the framew
 
 i build this stuff live. [here’s me figuring out how to add a product to a shop](https://www.youtube.com/watch?v=Rc2YSUaF7eo). i started with pen and paper.
 
-write the rule yourself or let an agent take a first swing. either way, leave the next person an example they can run. “the bot said so” is a terrible onboarding document.
+sometimes i write the code myself. sometimes i let a swarm of agents take a first swing. either way, i think i owe the next person an example they can run. “the bots agreed” is a terrible onboarding document.
 
 - [build your first app](https://neohaskell.org/getting-started/create-project/)
 - [visit neohaskell](https://neohaskell.org/)
